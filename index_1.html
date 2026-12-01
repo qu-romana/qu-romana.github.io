@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romana Qureshi | Applied GenAI Engineer</title>
+<meta name="description" content="Romana Qureshi, Applied GenAI Engineer in Riyadh. Creator of Hayat AI, first-response guidance for Hajj and Umrah pilgrims, and researcher in neural network pruning. MS in AI, King Saud University.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Romana Qureshi | Applied GenAI Engineer">
+<meta property="og:description" content="I build AI that is reliable enough to trust, and research how to make models smaller.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qu-romana.github.io/">
+<meta property="og:image" content="https://qu-romana.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ai_Romana">
+<meta name="twitter:image" content="https://qu-romana.github.io/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--band:#F6F7F9;--card:#FFFFFF;--card2:#F6F7F9;--ink:#0B0D12;--soft:#4B5363;--dim:#667085;--line:#E4E7EC;--acc:#2563EB;--accbg:#EEF4FF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--soft);font:16.5px/1.65 Geist,Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(600px circle at var(--mx,20%) var(--my,10%),rgba(37,99,235,.045),transparent 70%)}
+a{color:var(--ink);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+h1,h2,h3{color:var(--ink);font-weight:600;letter-spacing:-.025em;line-height:1.15;margin:0;text-wrap:balance}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tb{max-width:880px;margin:0 auto;padding:0 max(5vw,22px);display:flex;align-items:center;justify-content:space-between;gap:12px 24px;min-height:60px;flex-wrap:wrap}
+.tname{font-weight:600;color:var(--ink);letter-spacing:-.02em}
+.toc{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px}
+.toc a{display:inline-block;padding:10px 0;font-size:14.5px;font-weight:500;color:var(--dim);border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.toc a:hover{color:var(--ink)}.toc a.on{color:var(--acc);font-weight:600;border-bottom-color:var(--acc)}
+.page{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:0 max(5vw,22px)}
+header.side{padding:64px 0 56px}
+.who{display:flex;align-items:center;gap:14px}
+.who img{width:76px;height:76px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:1px solid var(--line)}
+.side h1{font-size:clamp(40px,6vw,60px);letter-spacing:-.045em;margin-top:24px}
+.role{color:var(--ink);font-size:20px;font-weight:500;margin-top:8px}
+.tag{margin:16px 0 0;max-width:46ch;font-size:18px}
+.tag b{color:var(--ink);font-weight:500}
+.avail{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.avail i{flex:none;width:7px;height:7px;border-radius:50%;background:#16A34A;box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+.socials{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14.5px;margin-top:20px}
+.socials a{color:var(--soft);padding:6px 0}.socials a:hover{color:var(--acc)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+main{padding:0 0 40px}
+section{scroll-margin-top:60px;padding:72px 0;position:relative}
+section.band{background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+section.band .card:hover{background:#fff}
+section.band .hook,section.band .cmp{background:#fff}
+section>.st{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0 0 22px;display:flex;align-items:center;gap:14px}
+section>.st::after{content:"";flex:1;height:1px;background:var(--line)}
+
+.about p{margin:0 0 16px}
+.about p b{color:var(--ink);font-weight:500}
+.demo{margin:40px 0 0;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 40px -24px rgba(16,24,40,.25)}
+.demo video{display:block;width:100%;height:auto;aspect-ratio:1280/568;border-radius:10px;background:#0b0f1a}
+.demo figcaption{font-size:13.5px;color:var(--dim);padding:10px 6px 2px}
+.card{position:relative;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:20px;padding:24px;margin:0 -24px 8px;border-radius:14px;border:1px solid transparent;transition:background .2s,border-color .2s}
+.card:hover{background:var(--card);border-color:var(--line)}
+.when{font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);padding-top:4px}
+.card h3{font-size:19px;letter-spacing:-.015em;margin-bottom:8px}
+.card h3 a:hover{color:var(--acc)}
+.card p{margin:0 0 12px;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chips span{font-size:12.5px;font-weight:500;color:var(--acc);background:var(--accbg);padding:4px 11px;border-radius:999px}
+.metric{display:flex;align-items:baseline;gap:12px;margin:6px 0 14px;padding:12px 14px;border-radius:10px;background:var(--card2);border:1px solid var(--line)}
+.metric b{flex:none;font-size:30px;font-weight:600;color:var(--ink);letter-spacing:-.03em;line-height:1}
+.metric span{font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px;font-weight:500;margin-bottom:12px}
+.links a{color:var(--acc);padding:6px 0}.links a:hover{text-decoration:underline;text-underline-offset:3px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 14px;font-size:13.5px}
+.steps span{color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--card2)}
+.steps i{color:var(--dim);font-style:normal}
+.lock{font-size:12px;font-weight:600;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:2px}
+.pattern{margin:28px 0 12px;font-size:15.5px;color:var(--ink)}
+.hook{padding:24px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-bottom:28px}
+.hook .big{display:flex;align-items:baseline;gap:14px;font-size:clamp(44px,5vw,64px);font-weight:700;letter-spacing:-.05em;color:var(--ink);line-height:1}
+.hook .big span{font-size:.45em;color:var(--dim);font-weight:500}
+.hook .big em{font-style:normal;color:var(--acc)}
+.hook p{margin:14px 0 18px;font-size:15.5px}
+.growth .row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.4em;align-items:center;gap:12px;margin:8px 0;font-size:13.5px}
+.growth .row em{font-style:normal;color:var(--dim);margin-left:4px;font-size:12.5px}
+.growth .bar{height:6px;border-radius:3px;background:linear-gradient(90deg,#93B4F5,var(--acc))}
+.growth .val{text-align:right;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.src{font-size:12.5px;color:var(--dim);margin:10px 0 0}
+.cmp{margin:6px 0 14px;padding:14px 16px 10px;border-radius:12px;background:var(--card2);border:1px solid var(--line)}
+.crow{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:12px;align-items:center;padding:4px 0}
+.crow b{display:block;font-size:14px;color:var(--ink);font-weight:500}.crow .s{font-size:12px;color:var(--dim)}
+.track{position:relative;height:46px}
+.track .ln{position:absolute;top:22px;left:0;right:0;height:1px;background:var(--line)}
+.track .seg{position:absolute;top:21px;height:3px;background:var(--acc);opacity:.4}
+.track .pt{position:absolute;top:17px;width:11px;height:11px;margin-left:-5.5px;border-radius:50%}
+.track .t{position:absolute;font-size:12px;white-space:nowrap;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.pb{background:var(--dim)}.pm{background:var(--acc)}
+.axis{display:flex;justify-content:space-between;font-size:11.5px;color:var(--dim)}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;color:var(--dim);margin-top:6px}
+.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.next{font-size:14.5px;color:var(--dim);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;margin-top:8px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tools span{font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:8px;padding:4px 10px}
+.mail{display:inline-block;font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.03em;color:var(--ink);margin:6px 0 16px;word-break:break-all}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:hover{opacity:.9}
+footer{font-size:13.5px;color:var(--dim);padding:28px 0 8px;border-top:1px solid var(--line)}
+@media(max-width:640px){
+  .card{margin:0 0 8px;padding:18px 0;grid-template-columns:minmax(0,1fr);gap:6px}
+  .card:hover{background:transparent;border-color:transparent}
+  .toc{gap:2px 16px}.tname{display:none}.tb{justify-content:center}
+  header.side{padding-top:44px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.toc a{transition:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Sections">
+  <div class="tb">
+    <a class="tname" href="#top">Romana Qureshi</a>
+    <ul class="toc">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="page" id="top">
+  <header class="side">
+    <div>
+      <div class="who"><img src="romana.jpg" alt="Portrait of Romana Qureshi" width="560" height="700"></div>
+      <h1>Romana Qureshi</h1>
+      <div class="role">Applied GenAI Engineer</div>
+      <p class="tag">I build AI that is <b>reliable enough to trust</b>, and research how to make models <b>smaller</b>.</p>
+      <div class="avail"><i aria-hidden="true"></i>Open to GenAI, ML and LLM roles · Riyadh, remote or relocation</div>
+    </div>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/romanaqureshi1613/">LinkedIn</a>
+      <a href="https://github.com/qu-romana">GitHub</a>
+      <a href="https://x.com/ai_Romana">X</a>
+      <a href="https://www.researchgate.net/profile/Romana-Qureshi-2">ResearchGate</a>
+      <a href="https://huggingface.co/RomanaQureshi">Hugging Face</a>
+      <a href="https://medium.com/@rq.romana">Medium</a>
+    </div>
+    <figure class="demo">
+        <video src="hero-loop.mp4" poster="hero-poster.jpg" autoplay muted loop playsinline aria-label="Hayat AI demo: a pilgrim's injury is described, Hayat asks how it happened, then gives the fracture protocol"></video>
+        <figcaption>Hayat AI in use: it asks how the injury happened before choosing the protocol. Recorded on an earlier version.</figcaption>
+      </figure>
+  </header>
+
+  <main>
+    <section id="about" aria-label="About">
+      <h2 class="st">About</h2>
+      <div class="about">
+        <p>I'm an Applied GenAI Engineer in Riyadh. I created <b>Hayat AI</b>, a retrieval-augmented system that gives first-response guidance to Hajj and Umrah pilgrims in the minutes before help arrives. It went live for pilgrims during Hajj 2026.</p>
+        <p>My research is on <b>neural network compression</b>: removing most of a network's weights while keeping its accuracy. I hold an MS in Artificial Intelligence from King Saud University (GPA 4.93/5.0), an MS in Mathematics and a BS in Computer Science. Mathematics shapes how I evaluate models, and when I choose deterministic code over AI.</p>
+      </div>
+    </section>
+
+    <section id="work" class="band" aria-label="Work">
+      <h2 class="st">Work</h2>
+      <article class="card">
+        <div class="when">2026 · Live</div>
+        <div>
+          <h3><a href="https://romanaqureshi-hayat-ai-hajj-medical-emergency-guidance.hf.space">Hayat AI ↗</a></h3>
+          <p>No structured, Hajj-specific first-response knowledge base existed, so I built one: 20 protocols curated from 6 peer-reviewed Hajj medical papers, ANZCOR guidelines and Saudi Ministry of Health guidance. When two conditions look alike, it asks one focused question instead of guessing.</p>
+          <div class="steps" aria-label="How it works"><span>Describe</span><i>→</i><span>Retrieve (FAISS)</span><i>→</i><span>Check ambiguity</span><i>→</i><span>Ask once</span><i>→</i><span>Guide</span></div>
+          <div class="metric"><b>92.7%</b><span>protocol-selection accuracy (280/302) on HajjMedBench, with simulated clarification answers. All 22 misses were between clinically similar conditions.</span></div>
+          <div class="links"><a href="https://romanaqureshi-hayat-ai-hajj-medical-emergency-guidance.hf.space">Try the app</a><a href="https://github.com/qu-romana/Hayat-AI-RAG-Emergency-Guidance-Hajj-Pilgrims">Code</a><a href="https://medium.com/@rq.romana/i-built-hayat-ai-to-bridge-the-first-critical-moments-for-hajj-and-umrah-pilgrims-5c7192be2f29">Story</a><a href="hayat-full-demo.mp4">Full demo</a></div>
+          <div class="chips"><span>RAG</span><span>sentence-transformers</span><span>FAISS</span><span>LLM</span><span>Gradio</span></div>
+        </div>
+      </article>
+
+      <p class="pattern">In industry work I use one pattern: the LLM reads, deterministic code checks, and a person decides on unclear cases.</p>
+
+      <article class="card">
+        <div class="when">2026</div>
+        <div>
+          <h3>FinAgent <span class="lock">Private</span></h3>
+          <p>Agentic contract and invoice verification. The LLM interprets contract language; Python tools check every rate, VAT line, cap and duplicate; unresolved cases go to human review.</p>
+          <div class="chips"><span>LLM agents</span><span>Tool use</span><span>Python</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="when">Industry</div>
+        <div>
+          <h3>Contract-based auditing <span class="lock">Private</span></h3>
+          <p>Scanned contracts turned into structured, traceable billing rules for insurance claims and construction invoices, with clause-level provenance and conservative handling of ambiguous cases.</p>
+          <div class="chips"><span>Document AI</span><span>LLM</span><span>Rules engine</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="when">Industry</div>
+        <div>
+          <h3>Property assistant <span class="lock">Private</span></h3>
+          <p>A customer-facing conversational AI assistant for a property platform, containerised with Docker.</p>
+          <div class="chips"><span>Conversational AI</span><span>Docker</span></div>
+        </div>
+      </article>
+      <p class="src" style="margin-top:4px">Private code; happy to walk through any of these in an interview.</p>
+
+      <div class="tools" aria-label="Tools"><span>Python</span><span>PyTorch</span><span>Hugging Face</span><span>sentence-transformers</span><span>FAISS</span><span>LLM APIs</span><span>Gradio</span><span>Docker</span><span>Git</span></div>
+    </section>
+
+    <section id="research" aria-label="Research">
+      <h2 class="st">Research</h2>
+      <div class="hook">
+        <div class="big">61M <span>→</span> <em>1T</em></div>
+        <p>AlexNet had 61 million parameters in 2012. The open model Kimi K2 has about 1 trillion in 2025, roughly 17,000 times more, and the curve is still rising. Every parameter costs memory, energy and money. I research how many of them a network actually needs.</p>
+        <div id="growth" class="growth"></div>
+        <p class="src">Total parameters, log scale, as reported by each model's authors. DeepSeek-V3 and Kimi K2 use only part of theirs for each token.</p>
+      </div>
+
+      <article class="card">
+        <div class="when">2026 · arXiv</div>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2606.12278">Finding Sparse Subnetworks in One Training Cycle via Progressive Magnitude-Based Pruning ↗</a></h3>
+          <p style="font-size:14px"><span style="color:var(--ink)">Romana Qureshi</span>, Hafida Benhidour, Said Kerrache, Nahlah Aljeraisy</p>
+          <p>The Lottery Ticket Hypothesis finds sparse networks but needs many full training runs. My method needs one: it raises sparsity gradually during training and keeps re-choosing which weights to keep.</p>
+          <div class="cmp">
+            <div id="cmp"></div>
+            <div class="key"><span><i class="pb"></i>Published baseline</span><span><i class="pm"></i>My method, one run</span><span>CIFAR-10 accuracy · GraSP at 98% sparsity</span></div>
+          </div>
+          <div class="links"><a href="https://arxiv.org/abs/2606.12278">Paper</a><a href="https://github.com/qu-romana/Finding_Dynamic_Lottery_Tickets_in_One_Training_Cycle">Code</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="when">2026 · Journal</div>
+        <div>
+          <h3><a href="https://www.researchgate.net/publication/403875072_Optimizing_Neural_Networks_using_Sparsity_and_Pruning_Techniques_JOURNAL_OF_COMPUTER_SCIENCE_ISSN_NO_1549-3636">Optimizing Neural Networks using Sparsity and Pruning Techniques ↗</a></h3>
+          <p style="font-size:14px"><span style="color:var(--ink)">Romana Qureshi</span>, Manar I. Hosny · Journal of Computer Science, Vol. 19, Issue 3</p>
+          <p>How pruning and sparsity techniques cut the computation and memory of neural networks while keeping them accurate. My first paper as lead author.</p>
+        </div>
+      </article>
+      <p class="next">More papers on model compression are on the way, including one under journal review.</p>
+    </section>
+
+    <section id="news" class="band" aria-label="News">
+      <h2 class="st">News</h2>
+      <article class="card"><div class="when">Jun 2026</div><div><p style="margin:0">Graduated with an MS in Artificial Intelligence from King Saud University, GPA 4.93/5.0. <a style="color:var(--acc)" href="https://www.linkedin.com/feed/update/urn:li:activity:7485253474666995712/">Post</a></p></div></article>
+      <article class="card"><div class="when">Jun 2026</div><div><p style="margin:0">Released single-cycle pruning on arXiv. <a style="color:var(--acc)" href="https://arxiv.org/abs/2606.12278">Paper</a></p></div></article>
+      <article class="card"><div class="when">May 2026</div><div><p style="margin:0">Hayat AI went live for pilgrims during Hajj 2026; my article on it was republished by AI Quantum Intelligence. <a style="color:var(--acc)" href="https://www.linkedin.com/feed/update/urn:li:activity:7457029531132977152/">Post</a> · <a style="color:var(--acc)" href="https://aiquantumintelligence.com/i-built-hayat-ai-to-bridge-the-first-critical-moments-for-hajj-and-umrah-pilgrims">Article</a></p></div></article>
+      <article class="card"><div class="when">Mar 2026</div><div><p style="margin:0">First paper as lead author, in the Journal of Computer Science. <a style="color:var(--acc)" href="https://www.linkedin.com/feed/update/urn:li:activity:7452293656675328001/">Post</a></p></div></article>
+    </section>
+
+    <section id="contact" aria-label="Contact">
+      <h2 class="st">Contact</h2>
+      <h2 style="font-size:clamp(26px,3vw,34px)">Building AI people need to trust? I'd like to hear from you.</h2>
+      <p class="mail" id="mail">Email loads here</p>
+      <div class="cta">
+        <a class="btn" id="mailbtn" href="#contact">Send an email</a>
+        <button class="btn ghost" id="copy" type="button">Copy address</button>
+        <span id="copied" role="status" style="font-size:14px"></span>
+      </div>
+      <p class="src" style="margin-top:18px">CV available on request · <a style="color:var(--soft)" href="https://orcid.org/0009-0001-3405-2517">ORCID</a></p>
+    </section>
+
+    <footer>© 2026 Romana Qureshi</footer>
+  </main>
+</div>
+
+<script>
+{
+  const addr = ['romana', '.', 'rq'].reverse().join('') + String.fromCharCode(64) + ['com', 'gmail'].reverse().join('.');
+  document.getElementById('mail').textContent = addr;
+  document.getElementById('mailbtn').href = 'mailto:' + addr;
+  const note = document.getElementById('copied');
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(addr); note.textContent = 'Copied.'; }
+    catch (e) { note.textContent = 'Select the address above to copy it.'; }
+  });
+
+  const rv = [...document.querySelectorAll('main .card, .hook, .demo, .about, .pattern')];
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    rv.forEach(el => el.classList.add('reveal'));
+    const revObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    rv.forEach(el => revObs.observe(el));
+  }
+  const links = [...document.querySelectorAll('.toc a')];
+  const secs = [...document.querySelectorAll('main section[id]')];
+  const setOn = id => links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
+  const pick = () => {
+    const y = window.scrollY + window.innerHeight * 0.35;
+    let cur = secs[0].id;
+    for (const s of secs) if (s.offsetTop <= y) cur = s.id;
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = secs[secs.length - 1].id;
+    setOn(cur);
+  };
+  let ticking = false;
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { pick(); ticking = false; }); } }, { passive: true });
+  window.addEventListener('resize', pick);
+  links.forEach(a => a.addEventListener('click', () => setOn(a.getAttribute('href').slice(1))));
+  pick();
+
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    window.addEventListener('pointermove', e => {
+      document.documentElement.style.setProperty('--mx', e.clientX + 'px');
+      document.documentElement.style.setProperty('--my', e.clientY + 'px');
+    }, { passive: true });
+  }
+
+  const growth = [['AlexNet','2012',61e6,'61M'],['GPT-2','2019',1.5e9,'1.5B'],['GPT-3','2020',175e9,'175B'],['Llama 3.1','2024',405e9,'405B'],['DeepSeek-V3','2024',671e9,'671B'],['Kimi K2','2025',1.04e12,'1T']];
+  const lo = Math.log10(3e7), hi = Math.log10(1.04e12);
+  document.getElementById('growth').innerHTML = growth.map(([n,y,v,l]) =>
+    `<div class="row"><span style="color:var(--ink)">${n}<em>${y}</em></span><div class="bar" style="width:${Math.max(3,(Math.log10(v)-lo)/(hi-lo)*100).toFixed(1)}%"></div><span class="val">${l}</span></div>`).join('');
+
+  const cmp = [['ResNet-18','72.9% sparse · vs LTH','90.5',95.12],['VGG-like','97% sparse · vs SNIP','≈92.0',93.13],['VGG-19','97.97% sparse · vs GraSP','92.19',93.44]];
+  const a0 = 88, a1 = 96, x = v => ((parseFloat(String(v).replace('≈','')) - a0) / (a1 - a0) * 100).toFixed(2) + '%';
+  document.getElementById('cmp').innerHTML = cmp.map(([net,sp,bv,mv]) =>
+    `<div class="crow"><div><b>${net}</b><span class="s">${sp}</span></div>
+     <div class="track"><div class="ln"></div><div class="seg" style="left:${x(bv)};width:calc(${x(mv)} - ${x(bv)})"></div>
+     <i class="pt pb" style="left:${x(bv)}"></i><span class="t" style="left:${x(bv)};top:31px;color:var(--dim)">${bv}%</span>
+     <i class="pt pm" style="left:${x(mv)}"></i><span class="t" style="left:${x(mv)};top:0;color:var(--acc);font-weight:600">${mv}%</span></div></div>`).join('') +
+    '<div class="crow"><span></span><div class="axis"><span>88%</span><span>92%</span><span>96%</span></div></div>';
+}
+</script>
+</body>
+</html>
